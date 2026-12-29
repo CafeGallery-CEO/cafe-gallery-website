@@ -1,0 +1,139 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Café Gallery Owners Dashboard (mock)</title>
+<meta name="claude:search" content="A clickable mock of a business owners dashboard with sample data: enquiries, customers, quotations, pipeline, projects, website content and settings. Navy and gold admin panel.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff6dc;--card:#fff;--tx:#0a1240;--mut:#4a5280;--ln:#eadca8;--g:#fbbd0b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a1240;--card:#111a55;--tx:#fff;--mut:#b4bdf0;--ln:#27388f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a1240;--card:#111a55;--tx:#fff;--mut:#b4bdf0;--ln:#27388f}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 Inter,system-ui,sans-serif}
+.app{display:flex;min-height:100vh}h1{font-size:20px;margin:0}h2{font-size:16px;margin:0 0 10px}
+aside{width:240px;flex:none;background:linear-gradient(180deg,#0a1240,#14219e);color:#fff;padding:24px 16px;display:flex;flex-direction:column;gap:4px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;padding:0 8px 24px}.logo i{width:12px;height:12px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(251,189,11,.25)}
+aside button{background:none;border:0;color:#dfe3ff;font:500 14px Inter,system-ui;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer}aside button:hover{background:rgba(255,255,255,.08)}
+aside button[aria-current]{background:linear-gradient(#ffd24a,#fbbd0b);color:#0a1240;font-weight:700;box-shadow:0 8px 20px rgba(251,189,11,.3)}
+.col{flex:1;min-width:0}.top{min-height:72px;background:var(--card);border-bottom:1px solid var(--ln);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 32px}
+.who{display:flex;align-items:center;gap:8px;border:1px solid var(--ln);border-radius:999px;padding:3px 14px 3px 3px;font-weight:600}
+.av{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#3550ff,#14219e);color:#fff;display:grid;place-items:center;font-size:11px}
+#msg{background:var(--g);color:#0a1240;padding:8px 32px}#msg:empty{display:none}
+main{max-width:1280px;padding:32px;display:grid;gap:24px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:20px;min-width:0;box-shadow:0 10px 28px -14px rgba(10,18,64,.35)}
+.hero{border-radius:16px;padding:32px 40px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/32px 32px,radial-gradient(70% 90% at 78% 42%,#3550ff 0%,#1a2cc4 40%,#0a1240 100%);box-shadow:0 16px 40px rgba(26,44,196,.3)}
+.hero h2{font-size:30px;margin:0}.hero p{margin:8px 0 0;color:#dfe3ff}
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.pipe button{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:16px;padding:20px;text-align:left;font:inherit;cursor:pointer;box-shadow:0 10px 28px -14px rgba(10,18,64,.35)}.pipe button:hover{transform:translateY(-2px);border-color:var(--g)}
+.pipe i{display:block;width:36px;height:36px;border-radius:50%;border:10px solid var(--c);background:var(--card)}.pipe b{display:block;font-size:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;align-items:start}
+label{display:block;font-size:13px;color:var(--mut);margin:8px 0 3px}
+input,select,textarea{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:8px 10px}
+.btn{font:600 13px Inter,system-ui;background:linear-gradient(#ffd24a,#fbbd0b);color:#0a1240;border:1px solid transparent;border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.alt{background:transparent;color:var(--tx);border-color:var(--ln)}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 12px}
+.item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);font:inherit;padding:10px 6px;cursor:pointer}.item[aria-current]{box-shadow:inset 4px 0 var(--g);padding-left:12px}
+.item small,.mut{color:var(--mut)}.item small{display:block}
+.chk label{color:var(--tx);font-size:14px}.chk input{width:auto;margin-right:8px}
+iframe{width:100%;height:420px;border:1px solid var(--ln);border-radius:10px;background:#fff;margin-top:12px}
+summary{cursor:pointer;font-weight:700;margin-top:16px}
+:focus-visible{outline:3px solid #3550ff;outline-offset:2px}
+@media(max-width:900px){.app{display:block}aside{width:auto;flex-direction:row;flex-wrap:wrap;padding:12px}.logo{width:100%;padding:0 8px 6px}main,.top{padding:16px}.two{grid-template-columns:minmax(0,1fr)}.hero{padding:24px}}
+aside small{color:#b4bdf0;padding:12px 12px 2px}.who{margin:0;padding:4px 12px}.who select{width:auto;border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.bar{display:flex;gap:8px;align-items:center;margin:6px 0}.bar span{width:45%;overflow-wrap:anywhere}.bar i{height:10px;border-radius:9px;background:linear-gradient(90deg,#3550ff,#fbbd0b)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--ln)}.link{background:none;border:0;color:var(--tx);font:600 14px Inter,system-ui;text-decoration:underline;cursor:pointer;padding:0;text-align:left}
+main{grid-template-columns:minmax(0,1fr)}main>.row{margin:0}@media(max-width:900px){aside small{width:100%}}
+</style></head><body>
+<div class="app"><aside id="nav"></aside><div class="col"><header class="top"><h1 id="title"></h1><label class="who">Preview role <select id="role"></select></label></header><div id="msg">Mock version: all records are sample data, nothing is sent, and changes reset when you reload.</div><main id="m"></main></div></div>
+<script>
+const day=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+const E='New,Under Review,Awaiting Information,Contacted,Qualified,Quotation Required,Quotation Sent,Negotiation,Won,Lost,Closed',PUB='Draft,Published,Unpublished';
+// key: [title, group, fields, status options]
+const M={enquiries:['Enquiries','Business','ref,name,business,email,phone,category,source,priority,assigned,followUp,date,message,notes',E],
+customers:['Customers','Business','name,contact,email,phone,industry,notes','Prospect,Lead,Active Customer,Previous Customer,Inactive Customer'],
+quotations:['Quotations','Business','ref,customer,item,quantity,unitPrice,discount,date,expires,terms','Draft,Pending Approval,Sent,Viewed,Accepted,Declined,Expired,Cancelled'],
+opportunities:['Pipeline','Business','name,customer,value,nextAction,decisionDate','New Opportunity,Discovery,Requirements Gathering,Proposal Preparation,Proposal Sent,Negotiation,Won,Lost'],
+projects:['Projects','Business','ref,name,customer,value,progress,milestone,tasks,targetDate','Planning,Requirements,Design,Development,Testing,Client Review,Revision,Ready for Delivery,Completed,On Hold,Cancelled'],
+interactions:['Calls and WhatsApp','Business','date,type,customer,staff,summary,nextAction','Open,Done'],
+pages:['Pages and pillars','Website','name,headline,body,callToAction,order',PUB],
+products:['Products','Website','name,stage,description,features,order',PUB],
+services:['Services','Website','name,description,pricingType,startingPrice,timeframe,order',PUB],
+packages:['Pricing','Website','name,description,price,included,extras,order',PUB],
+portfolio:['Portfolio','Website','name,category,challenge,solution,stage',PUB],
+media:['Media','Website','name,type,size,altText,usedOn','Private,Public'],
+seo:['SEO','Website','page,seoTitle,metaDescription,slug',"Index,No index"],
+announcements:['Announcements','Website','title,description,start,end,location',PUB],
+forms:['Forms','Website','name,requiredFields,confirmation,recipient','Active,Inactive'],
+templates:['Email templates','Administration','name,subject,body','Active,Inactive'],
+notifications:['Notifications','Administration','date,to,subject','Pending,Sent,Delivered,Failed'],
+users:['Users and roles','Administration','name,email,role','Active,Disabled'],
+settings:['Settings','Administration','name,value','Set,Not set'],
+audit:['Audit log','Administration','time,user,action,record','Recorded']};
+const S={};for(const k in M)S[k]=[];
+let id=0,view='home',sel=null,q='',flt='',days=30,role='Owner';
+const put=(k,o)=>{o={id:++id,status:M[k][3].split(',')[0],...o};S[k].unshift(o);return o};
+const log=(action,record)=>put('audit',{time:new Date().toLocaleString('en-ZA'),user:role,action,record});
+const ref=(p,k)=>`CG-${p}-2026-${String(S[k].length+1).padStart(4,'0')}`;
+[['Sample Person A','Sample Bakery','Website development','Contact form','Won',40],['Sample Person B','Sample Logistics','Custom software','Quotation form','Quotation Sent',18],['Sample Person C','Sample Clinic','E-commerce','Product page','Contacted',9],['Sample Person D','Sample Traders','Hosting and maintenance','Contact form','New',2],['Sample Person E','Sample Studio','Kay Callflow','Product page','New',0]].forEach(([name,business,category,source,status,n])=>put('enquiries',{ref:ref('ENQ','enquiries'),name,business,category,source,status,email:'sample@example.com',phone:'000 000 0000',priority:'Normal',assigned:'Owner',followUp:day(n>5?0:-3),date:day(n),message:'Sample enquiry about '+category.toLowerCase()+'.',notes:''}));
+put('customers',{name:'Sample Bakery',contact:'Sample Person A',email:'sample@example.com',phone:'000 000 0000',status:'Active Customer'});
+put('quotations',{ref:ref('QUO','quotations'),customer:'Sample Bakery',item:'Business website',quantity:1,unitPrice:1000,discount:0,date:day(30),expires:day(0),terms:'Sample terms',status:'Accepted'});
+put('quotations',{ref:ref('QUO','quotations'),customer:'Sample Logistics',item:'Booking system',quantity:1,unitPrice:2000,discount:0,date:day(10),expires:day(-20),terms:'Sample terms',status:'Sent'});
+put('opportunities',{name:'Booking system',customer:'Sample Logistics',value:2000,nextAction:'Follow up',status:'Proposal Sent'});
+put('projects',{ref:ref('PRJ','projects'),name:'Bakery website',customer:'Sample Bakery',value:1000,progress:'40%',milestone:'Design approval',tasks:'Collect photos',status:'Design'});
+put('interactions',{date:day(1),type:'Call',customer:'Sample Clinic',staff:'Owner',summary:'Sample call note',nextAction:'Send information'});
+['Homepage','About Us','Discover','Create','Develop','Connect','Support','Grow','Contact Us'].reverse().forEach(name=>put('pages',{name,headline:name,body:'Sample text',status:'Published'}));
+put('products',{name:'TyreConnect',stage:'In Development',description:'Tyre-industry e-commerce platform',status:'Published'});
+put('products',{name:'Kay Callflow',stage:'Designed; demo video in development',description:'Call scheduling and management system',status:'Published'});
+['Business Website Development','E-commerce Development','Custom Software Development','Web Application Development','Website Redesign','Hosting','Website Maintenance','Technical Support','Business Process Digitisation','Custom Digital Solutions'].reverse().forEach(name=>put('services',{name,pricingType:'Custom quotation',status:'Published'}));
+put('packages',{name:'Sample web package',description:'Placeholder until you approve prices',price:'To be confirmed'});
+['TyreConnect','Kay Callflow'].forEach(name=>put('portfolio',{name,stage:name==='TyreConnect'?'In development':'Designed concept',status:'Published'}));
+put('media',{name:'cafe-gallery-logo.png',type:'Image',size:'sample',altText:'Café Gallery logo',status:'Public'});
+put('seo',{page:'Home',seoTitle:'Café Gallery',metaDescription:'Digital Solutions. Limitless Possibilities.',slug:'/'});
+put('announcements',{title:'Sample announcement',description:'Sample text'});
+['General contact','Request a quotation','Custom software','Website development','E-commerce','Product enquiry','Project consultation'].reverse().forEach(name=>put('forms',{name,requiredFields:'name, email, message',confirmation:'Thank you, we received your enquiry.',recipient:'mrtsosane@outlook.com'}));
+['Enquiry received','General response','Request for information','Consultation invitation','Quotation sent','Quotation follow-up','Project acknowledgement','Project update','Enquiry closure'].reverse().forEach(name=>put('templates',{name,subject:name+' – {reference}',body:'Hello {name},'}));
+put('users',{name:'Business owner',email:'mrtsosane@outlook.com',role:'Owner'});
+[['Company name','Café Gallery'],['Tagline','Digital Solutions. Limitless Possibilities.'],['Contact email','mrtsosane@outlook.com'],['Telephone and WhatsApp','067 116 0853'],['VAT','Off']].forEach(([name,value])=>put('settings',{name,value,status:'Set'}));
+log('Loaded sample data','System');
+const ACCESS={Owner:Object.keys(M),Administrator:Object.keys(M).filter(k=>!['users','settings'].includes(k)),'Content Editor':Object.keys(M).filter(k=>M[k][1]==='Website'&&k!=='forms'),'Sales / Enquiry Manager':['enquiries','customers','quotations','opportunities','interactions']};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const R=n=>'R'+Number(n||0).toLocaleString('en-ZA'),total=x=>x.quantity*x.unitPrice-(+x.discount||0),label=f=>f.replace(/[A-Z]/g,c=>' '+c.toLowerCase()).replace(/^./,c=>c.toUpperCase());
+const options=(a,v)=>a.map(o=>`<option ${o===v?'selected':''}>${esc(o)}</option>`).join('');
+const sum=(a,f)=>a.reduce((n,x)=>n+(+f(x)||0),0);
+function bars(t,a,key){const c={};a.forEach(x=>c[key(x)]=(c[key(x)]||0)+1);const max=Math.max(1,...Object.values(c));return `<section class="card"><h2>${t}</h2>${Object.entries(c).map(([k,n])=>`<div class="bar"><span>${esc(k)}</span><i style="width:${n/max*45}%"></i><b>${n}</b></div>`).join('')||'<p class="mut">Nothing in this period.</p>'}</section>`}
+const stat=(n,t,go)=>`<button data-go="${go}"><b>${n}</b>${t}</button>`;
+function home(report){const e=S.enquiries.filter(x=>x.date>=day(days)),qs=S.quotations,c=s=>e.filter(x=>x.status===s).length;
+ return `<section class="hero"><div><h2>${report?'Reports':'Welcome back'}</h2><p>${c('New')} new enquiries in this period.</p></div><select id="days" style="width:auto">${[[0,'Today'],[7,'Last 7 days'],[30,'Last 30 days'],[90,'Last 90 days']].map(([v,t])=>`<option value="${v}" ${v===days?'selected':''}>${t}</option>`).join('')}</select></section>
+ <div class="pipe">${stat(e.length,'Enquiries','enquiries')+stat(c('New'),'New','enquiries')+stat(qs.filter(x=>x.status==='Sent').length,'Quotes awaiting reply','quotations')+stat(S.enquiries.filter(x=>x.followUp<=day(0)&&!['Won','Lost','Closed'].includes(x.status)).length,'Follow-ups due','enquiries')+stat(S.projects.filter(x=>!['Completed','Cancelled'].includes(x.status)).length,'Active projects','projects')}</div>
+ <p>Potential ${R(sum(S.opportunities.filter(x=>!['Won','Lost'].includes(x.status)),x=>x.value))}. Quoted ${R(sum(qs,total))}. Accepted ${R(sum(qs.filter(x=>x.status==='Accepted'),total))}. Invoices and payments are not tracked yet.</p>
+ <div class="grid">${bars('By source',e,x=>x.source)+bars('By service',e,x=>x.category)+bars('By stage',e,x=>x.status)+bars('Quotations',qs,x=>x.status)+bars('By month',e,x=>x.date.slice(0,7))}${report?'<section class="card"><h2>Website visits</h2><p class="mut">No analytics provider is connected, so no traffic is shown.</p></section>':bars('Recent activity',S.audit,x=>x.action)}</div>`}
+function detail(k){const x=S[k].find(r=>r.id===sel);if(!x)return '';const b=(a,t)=>`<button class="btn alt" data-a="${a}">${t}</button>`;
+ let extra='';if(k==='enquiries')extra=b('customer','Convert to customer')+b('quote','Create quotation')+b('opp','Create opportunity')+b('call','Log a call')+b('mail','Send reply');
+ if(k==='quotations')extra=b('send','Email quotation')+b('dup','Duplicate')+b('project','Create project');
+ if(M[k][3]===PUB)extra=b('publish','Publish');
+ return `<section class="card"><h2>${esc(x.ref||x.name||x.title||x.page)}</h2>${k==='audit'?M[k][2].split(',').map(f=>`<p><b>${label(f)}:</b> ${esc(x[f])}</p>`).join(''):`<div class="f"><div><label>Status</label><select data-k="status">${options(M[k][3].split(','),x.status)}</select></div>${M[k][2].split(',').map(f=>`<div><label>${label(f)}</label><input data-k="${f}" value="${esc(x[f])}" ${f==='ref'?'readonly':''}></div>`).join('')}</div>${k==='quotations'?`<p><b>Total ${R(total(x))}</b> (no VAT)</p>`:''}<div class="row"><button class="btn" data-a="save">Save</button>${extra}${b('archive','Archive')}</div>`}</section>`}
+function module(k){const f=M[k][2].split(',').slice(0,3),rows=S[k].filter(x=>!x.archived&&(!flt||x.status===flt)&&JSON.stringify(x).toLowerCase().includes(q.toLowerCase()));
+ return `<div class="row"><input id="q" placeholder="Search, then press Enter" value="${esc(q)}" style="max-width:260px"><select id="flt" style="width:auto"><option value="">All statuses</option>${options(M[k][3].split(','),flt)}</select>${k==='audit'?'':'<button class="btn" data-a="new">Add new</button>'}${k==='enquiries'?'<button class="btn alt" data-a="test">Simulate website enquiry</button>':''}</div>
+ ${detail(k)}<section class="card scroll"><table><tr>${f.map(x=>`<th>${label(x)}</th>`).join('')}<th>Status</th></tr>${rows.map(x=>`<tr>${f.map((c,i)=>`<td>${i?esc(x[c]):`<button class="link" data-id="${x.id}">${esc(x[c]||'Untitled')}</button>`}</td>`).join('')}<td>${esc(x.status)}</td></tr>`).join('')}</table>${rows.length?'':'<p class="mut">No records match.</p>'}</section>`}
+function render(){const a=ACCESS[role];if(!['home','reports'].includes(view)&&!a.includes(view))view=a[0];
+ const nb=(k,t)=>`<button data-go="${k}" ${k===view?'aria-current="page"':''}>${t}</button>`,full=role==='Owner'||role==='Administrator';
+ $('#nav').innerHTML='<div class="logo"><i></i>Café Gallery</div>'+(full?nb('home','Dashboard')+nb('reports','Reports'):'')+['Business','Website','Administration'].map(g=>{const l=a.filter(k=>M[k][1]===g);return l.length?`<small>${g}</small>`+l.map(k=>nb(k,M[k][0])).join(''):''}).join('');
+ if(!full&&!a.includes(view))view=a[0];
+ $('#title').textContent=view==='home'?'Dashboard':view==='reports'?'Reports':M[view][0];$('#m').innerHTML=M[view]?module(view):home(view==='reports')}
+const say=t=>$('#msg').textContent='Mock: '+t;
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset,k=view,x=S[k]?.find(r=>r.id===sel);
+ if(d.go){view=d.go;sel=null;q=flt=''}else if(d.id)sel=+d.id;else{const a=d.a;
+ if(a==='new'){sel=put(k,k==='enquiries'?{ref:ref('ENQ',k),date:day(0)}:k==='quotations'?{ref:ref('QUO',k),quantity:1,unitPrice:0,date:day(0)}:{}).id;q=flt='';log('Created record',M[k][0])}
+ if(a==='test'){const n=put('enquiries',{ref:ref('ENQ',k),name:'Sample visitor',business:'Sample Company',email:'sample@example.com',category:'Website development',source:'Quotation form',priority:'Normal',date:day(0),followUp:day(-1),message:'Sample submission'});put('notifications',{date:day(0),to:n.email,subject:'Enquiry received – '+n.ref});put('notifications',{date:day(0),to:'mrtsosane@outlook.com',subject:'New enquiry – '+n.ref});log('Enquiry received',n.ref);say(n.ref+' saved; two emails queued as Pending.')}
+ if(x){const name=x.ref||x.name||x.title||x.page;
+  if(a==='save'){const old=x.status;document.querySelectorAll('[data-k]').forEach(i=>x[i.dataset.k]=i.value);log(old===x.status?'Updated record':`Status ${old} to ${x.status}`,name);say('Saved.')}
+  if(a==='archive'){x.archived=true;sel=null;log('Archived record',name)}
+  if(a==='publish'){x.status='Published';log('Published',name)}
+  if(a==='customer'){if(S.customers.some(c=>c.name===x.business))say('That customer already exists, so no duplicate was made.');else{put('customers',{name:x.business||x.name,contact:x.name,email:x.email,phone:x.phone});x.status='Qualified';log('Converted to customer',name);say('Customer created.')}}
+  if(a==='quote'){put('quotations',{ref:ref('QUO','quotations'),customer:x.business,item:x.category,quantity:1,unitPrice:0,discount:0,date:day(0)});x.status='Quotation Required';log('Quotation drafted',name);say('Draft quotation added under Quotations.')}
+  if(a==='opp'){put('opportunities',{name:x.category,customer:x.business,value:0});log('Opportunity created',name);say('Added to Pipeline.')}
+  if(a==='call'){put('interactions',{date:day(0),type:'Call',customer:x.business,staff:role,summary:'Edit this note'});log('Call logged',name);say('Call added.')}
+  if(a==='mail'||a==='send'){put('notifications',{date:day(0),to:x.email||x.customer,subject:(a==='send'?'Quotation ':'Reply about ')+name});if(a==='send')x.status='Sent';log('Email queued',name);say('Email queued, not actually sent.')}
+  if(a==='dup'){put('quotations',{...x,id:++id,ref:ref('QUO','quotations'),status:'Draft'});log('Quotation duplicated',name);say('Copy added as a draft.')}
+  if(a==='project'){if(x.status!=='Accepted')say('Only an accepted quotation can become a project.');else if(S.projects.some(p=>p.from===x.id))say('This quotation already has a project.');else{put('projects',{ref:ref('PRJ','projects'),name:x.item,customer:x.customer,value:total(x),progress:'0%',from:x.id});log('Project created',name);say('Project added in Planning.')}}}}
+ render()});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='role'){role=t.value;view='home';sel=null}else if(t.id==='days')days=+t.value;else if(t.id==='flt')flt=t.value;else if(t.id==='q')q=t.value;else return;render()});
+$('#role').innerHTML=options(Object.keys(ACCESS),role);render();
+</script></body></html>
