@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Café Gallery – Digital Solutions Group</title>
+<meta name="claude:search" content="Corporate website for Café Gallery, a South African software and digital solutions company. A 3D six-blade camera aperture opens on the homepage and acts as navigation for six pillars. Sections cover services, the Kay Callflow and TyreConnect products, an Agile Innovation Lab, quote-based pricing and an enquiry form. Dark black and gold design.">
+<meta name="description" content="Café Gallery is a South African digital solutions group developing software, e-commerce platforms and digital products. Digital Solutions. Limitless Possibilities.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{--bg:#0a1240;--panel:#111a55;--line:#27388f;--gold:#fbbd0b;--tx:#ffffff;--mut:#b4bdf0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}h1,h2,h3{line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:84px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--gold);font:600 12px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(28px,4vw,44px)}.mut{color:var(--mut)}
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(10,18,64,.82);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}.brand svg{width:28px;height:28px}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px;overflow-x:auto}nav a{text-decoration:none;color:var(--mut);white-space:nowrap}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:13px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:none;color:var(--tx);border:1px solid #4a5cc8}.btn:hover{filter:brightness(1.1)}
+#hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;border:0;padding:90px 0 40px}
+#c3d,#heroSvg{position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:min(70vw,760px);height:min(70vw,760px);z-index:0}
+#heroSvg{display:none}.hero-copy{position:relative;z-index:2;max-width:560px;opacity:0;transform:translateY(16px);transition:all .9s .2s}
+body.ready .hero-copy{opacity:1;transform:none}.hero-copy h1{font-size:clamp(38px,6vw,68px)}
+.hero-copy p{color:#d4d4d4;font-size:18px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+#skip{position:absolute;z-index:3;right:20px;bottom:20px;background:#172073;color:var(--tx);border:1px solid #4a5cc8;border-radius:999px;padding:8px 14px;cursor:pointer}
+.tag{font-size:12px;color:var(--mut);margin-top:22px}
+@media(max-width:760px){#c3d,#heroSvg{opacity:.35;right:-30%}}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{font-size:19px}
+.pill{display:inline-block;font:600 12px ui-monospace,monospace;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.pl{display:grid;gap:36px;grid-template-columns:minmax(260px,420px) 1fr;align-items:center}@media(max-width:800px){.pl{grid-template-columns:1fr}}
+#ap{width:100%;height:auto;max-width:420px;margin:0 auto;display:block}
+#ap path{fill:#3a4bb0;cursor:pointer;transition:fill .3s,transform .3s;transform-box:fill-box;transform-origin:center}
+#ap path:hover{fill:#a8892a}#ap path.on{fill:var(--gold);filter:drop-shadow(0 0 10px var(--gold))}
+.pbtn{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.pbtn button,.stages button{background:var(--panel);color:var(--tx);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;font-size:14px}
+.pbtn button.on,.stages button.on{background:var(--gold);color:#111;border-color:var(--gold)}
+#pdesc{min-height:120px}#pdesc h3{font-size:30px;color:var(--gold)}
+.stages{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.mock{aspect-ratio:16/10;background:linear-gradient(135deg,#202020,#151515);border:1px dashed #555;border-radius:12px;margin:12px 0;display:grid;place-items:center;color:var(--mut);font-size:13px;text-align:center;padding:10px}
+.mock i{display:block;height:8px;background:#3040a8;border-radius:4px;margin:6px auto;width:70%}.mock i:nth-child(2){width:50%;background:rgba(251,189,11,.4)}
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:700px){form{grid-template-columns:1fr}}form .full{grid-column:1/-1}
+label{font-size:13px;color:var(--mut);display:block;margin-bottom:4px}
+input,select,textarea{width:100%;background:#111a55;border:1px solid #3a4bb0;color:var(--tx);border-radius:10px;padding:12px;font:inherit}
+.err{color:#ff8a80;font-size:12px;min-height:14px}.hp{position:absolute;left:-9999px}
+#out{border:1px solid var(--gold);border-radius:12px;padding:16px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mut);font-size:14px}footer .grid{margin-bottom:20px}footer a{display:block;text-decoration:none;padding:2px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:var(--gold);color:#111}
+header{inset:auto;top:calc(10px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(1000px,calc(100% - 20px));padding:0;border:1px solid #3040a8;border-radius:999px}header .wrap{height:52px;padding:0 18px}
+#hero{padding-top:110px}.hero-copy{max-width:700px}
+.hero-copy h1{font-size:clamp(38px,5.6vw,78px);font-weight:500;letter-spacing:-.045em;line-height:.98;background:linear-gradient(#fff,#b5b5b5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-copy h1 em{font-style:normal;background:linear-gradient(#ffd24a,#fbbd0b);-webkit-background-clip:text;background-clip:text}
+#skip{bottom:auto;top:calc(76px + env(safe-area-inset-top,0px));font:600 11px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+.rail{position:absolute;z-index:2;left:0;right:0;bottom:22px}.rail .wrap{display:flex;gap:6px;flex-wrap:wrap}
+.rail button{font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);background:#0f1856;border:1px solid #3040a8;border-radius:999px;padding:10px 14px;cursor:pointer;transition:all .25s}
+.rail button:hover,.rail button.on{color:#111;background:var(--gold);border-color:var(--gold)}
+.mq{overflow:hidden;border-top:1px solid var(--line);padding:22px 0}.mq div{display:flex;gap:48px;width:max-content;animation:mq 34s linear infinite;font-weight:600;font-size:clamp(40px,8vw,110px);letter-spacing:-.04em;line-height:1;color:#2a3a9a;text-transform:uppercase;white-space:nowrap}.mq span:nth-child(even){color:var(--gold)}@keyframes mq{to{transform:translateX(-50%)}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}.js .rv.in{opacity:1;transform:none}
+.mock.ui{display:block;text-align:left;aspect-ratio:auto;border-style:solid;border-color:#3040a8;padding:16px}.ui b{font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ui p{display:flex;gap:10px;align-items:center;margin:8px 0 0;background:#172073;border-radius:8px;padding:9px 11px;font-size:13px;color:#ddd}.ui u{text-decoration:none;font-family:ui-monospace,monospace;color:var(--gold)}.ui em{margin-left:auto;font-style:normal;font-size:11px;color:var(--mut)}.ui small{display:block;margin-top:10px;color:var(--mut);font-size:11px}
+#ring{width:100%;max-width:420px;margin:0 auto;display:block}#ring g circle{transition:fill .3s}
+.card{transition:border-color .3s,transform .3s}.card:hover{border-color:#fbbd0b;transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}.js .rv{opacity:1;transform:none}.card:hover{transform:none}}
+#hero>.wrap{width:100%}#c3d,#heroSvg{width:min(46vw,600px);height:min(46vw,600px);right:3vw}
+.hero-copy{max-width:600px}.hero-copy h1{font-size:clamp(36px,4.7vw,68px)}
+@media(max-width:760px){#c3d,#heroSvg{width:88vw;height:88vw;right:-22vw;top:58%;opacity:.28}.hero-copy h1{font-size:clamp(36px,11vw,52px)}.rail{position:static;padding:24px 0 0}#hero{flex-direction:column;align-items:stretch;justify-content:center}}
+.brand{white-space:nowrap}.btn.ghost{background:rgba(10,18,64,.6)}@media(max-width:760px){#c3d,#heroSvg{opacity:.18}}
+nav{gap:14px;font-size:13px}.sh{margin:46px 0 14px;font:600 12px ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.grp{margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:0}.grp b{display:block}.grp small{color:var(--mut);font-size:12px}
+.g1,.g2,.g3{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 22px;text-align:center;text-decoration:none}.g1{border-color:var(--gold)}.gk{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;border-top:1px solid var(--gold);margin-top:22px;padding-top:22px;position:relative}.gk::before{content:"";position:absolute;left:50%;top:-23px;height:22px;border-left:1px solid var(--gold)}.g2{border-color:#fbbd0b}
+.tcm{margin:36px 0 0;background:var(--panel);border:1px solid #3040a8;border-radius:16px;padding:18px;max-width:980px}.tch{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.tch span{font-size:11px;color:var(--mut);border:1px solid #3040a8;border-radius:6px;padding:2px 8px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.kp div,.tcb>div{background:#172073;border-radius:10px;padding:12px}.kp small,.tcb small{color:var(--mut);font-size:11px;display:block}.kp i{display:block;height:10px;width:55%;background:rgba(251,189,11,.4);border-radius:5px;margin-top:10px}
+.tcb{display:grid;grid-template-columns:1.5fr 1fr;gap:10px;margin-top:10px}@media(max-width:700px){.tcb{grid-template-columns:1fr}}.tcb p{display:flex;gap:8px;margin:8px 0 0;font-size:12px;color:#ddd}.tcb u{text-decoration:none;color:var(--gold);min-width:78px}.tcb svg{width:100%}
+.tcl{padding-left:20px;color:var(--mut);display:grid;gap:8px}.tcl li::marker{color:var(--gold)}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid #3a4bb0;border-radius:999px;padding:7px 14px;font-size:14px}
+.pr{font:600 13px ui-monospace,monospace;color:var(--gold);margin:12px 0}.card ul{padding-left:18px;color:var(--mut);font-size:14px}.card li{margin:4px 0}.card .btn{margin-top:14px}
+.mock.ui{display:block!important}.mock.ui p{width:100%}
+#hero{background:radial-gradient(70% 90% at 78% 42%,#3550ff 0%,#1a2cc4 40%,#0a1240 100%)}
+#tyreconnect{background:linear-gradient(180deg,#1a2cc4 0%,#0a1240 100%)}#tyreconnect .card,#tyreconnect .tcm{background:rgba(255,255,255,.08)}
+#products{background:#0d1750}#lab{background:#0d1750}
+.lt{--bg:#fff6dc;--panel:#ffffff;--line:#eadca8;--tx:#0a1240;--mut:#4a5280;--gold:#9a6200;background:var(--bg);color:var(--tx)}.lt .card{box-shadow:0 10px 28px -14px rgba(10,18,64,.35)}.lt .btn.ghost{border-color:#0a1240;background:none}
+.btn{background:#fbbd0b;color:#0a1240}.btn.ghost{background:rgba(10,18,64,.6);color:#fff}.lt .btn:not(.ghost){background:#0a1240;color:#fff}
+.hb{padding:9px 16px;font-size:13px;white-space:nowrap}.fab{position:fixed;z-index:30;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.vv{background:#fbbd0b;color:#0a1240;--gold:#0a1240;--mut:#3b3410}.vv .btn{background:#0a1240!important;color:#fff!important}.vv .btn.ghost{background:none!important;color:#0a1240!important;border:2px solid #0a1240}
+.bk{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:34px}.bk span{background:rgba(10,18,64,.08);border-radius:14px;padding:14px 20px;font-weight:600}.bk b{font:700 12px ui-monospace,monospace;display:block;letter-spacing:.14em;margin-bottom:4px}
+#contact{background:linear-gradient(180deg,#0a1240,#14219e)}#ap path{fill:#2a3a9a}.mq div{color:rgba(255,255,255,.14)}
+header{background:rgba(10,18,64,.82)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#hero" aria-label="Café Gallery home"><svg id="mini" viewBox="-310 -310 620 620" aria-hidden="true"></svg>Café Gallery</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#pillars">Approach</a><a href="#services">Services</a><a href="#products">Products</a><a href="#tyreconnect">TyreConnect</a><a href="#lab">Innovation Lab</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav><a class="btn pick hb" data-svc="Book a discovery session" href="#contact">Book a Session</a></div></header>
+<main>
+<section id="hero"><canvas id="c3d" aria-hidden="true"></canvas><svg id="heroSvg" viewBox="-310 -310 620 620" aria-hidden="true"></svg>
+<div class="wrap"><div class="hero-copy"><div class="eyebrow">Digital Solutions Group</div><h1>We Engineer<br><em>Digital Possibilities.</em></h1>
+<p>We develop innovative software, e-commerce platforms and digital solutions that help businesses solve problems, work smarter and grow.</p>
+<div class="cta"><a class="btn pick" data-svc="Book a discovery session" href="#contact">Book a Session</a><a class="btn ghost" href="#products">Explore Our Work</a></div>
+<div class="tag">Click a blade of the aperture to explore a pillar.</div></div></div>
+<button id="skip" type="button">Skip intro</button><div class="rail"><div class="wrap" id="rail" role="group" aria-label="Six pillars"></div></div></section>
+<div class="mq" aria-hidden="true"><div><span>Discover</span><span>Create</span><span>Develop</span><span>Connect</span><span>Support</span><span>Grow</span><span>Discover</span><span>Create</span><span>Develop</span><span>Connect</span><span>Support</span><span>Grow</span></div></div>
+
+<section id="about" class="lt"><div class="wrap"><div class="eyebrow">Introducing Café Gallery</div><h2>Technology products and solutions, not just websites.</h2>
+<p class="mut" style="max-width:760px">Café Gallery is a software development and digital solutions company. We research, design, develop and operate digital products, e-commerce platforms and business technology, starting in South Africa. We don’t just build websites. We engineer digital experiences, software products and connected solutions that help businesses move forward.</p>
+<div class="grid" style="margin-top:28px"><div class="card"><h3>Software &amp; innovation</h3><p class="mut">Custom software and technology built around real requirements.</p></div><div class="card"><h3>Real business problems</h3><p class="mut">Every solution starts by understanding the challenge it must solve.</p></div><div class="card"><h3>Connected ecosystems</h3><p class="mut">Software, e-commerce and integrations working together.</p></div></div>
+<div class="grp"><div class="g1"><b>Café Gallery</b><small>Parent company · Digital Solutions Group</small></div><div class="gk"><a class="g2" href="#tyreconnect"><b>TyreConnect SA</b><small>Flagship division · tyre industry platform</small></a><a class="g3" href="#products"><b>Kay Callflow</b><small>Product · call-centre scheduling</small></a></div></div></div></section>
+
+<section id="pillars"><div class="wrap"><div class="eyebrow">Our Approach · The Six Pillars</div><h2>Six blades. One way of working.</h2>
+<div class="pl"><svg id="ap" viewBox="-310 -310 620 620" role="group" aria-label="Six-blade aperture navigation"></svg>
+<div><div class="pbtn" id="pbtn" role="tablist" aria-label="Pillars"></div><div id="pdesc" aria-live="polite"></div></div></div></div></section>
+
+<section id="services" class="lt"><div class="wrap"><div class="eyebrow">What We Do · Web Solutions</div><h2>Services scoped to your requirements.</h2>
+<div class="grid">
+<div class="card"><h3>Website development</h3><p class="mut">Corporate and business websites, landing pages, custom design and development.</p></div>
+<div class="card"><h3>E-commerce development</h3><p class="mut">Online stores, product catalogues, carts, checkout; order-management integrations where scoped.</p></div>
+<div class="card"><h3>Custom software</h3><p class="mut">Business applications, workflow systems, internal tools, digital platforms.</p></div>
+<div class="card"><h3>Web applications</h3><p class="mut">Interactive apps, customer portals, admin interfaces, dashboards.</p></div>
+<div class="card"><h3>Hosting &amp; maintenance</h3><p class="mut">Hosting, maintenance, technical support, updates and improvements.</p></div>
+<div class="card"><h3>System integrations</h3><p class="mut">Payment gateways, third-party APIs, business systems, workflow automation.</p></div></div>
+<p class="mut" style="margin-top:18px">We also help with business process digitisation. Every project is scoped to the client’s needs.</p></div></section>
+
+<section id="products"><div class="wrap"><div class="eyebrow">Our Products</div><h2>Digital products from Café Gallery.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+<article class="card"><span class="pill">Designed</span><h3>Kay Callflow</h3><p class="mut">A flexible call-centre workflow and scheduling system to organise, schedule and manage daily calls, while staying flexible when schedules change, priorities shift or staff get busy.</p>
+<div class="mock ui" role="img" aria-label="Conceptual interface mockup, not a screenshot"><b>Daily call plan</b><p><u>09:00</u>Follow-ups<em>Scheduled</em></p><p><u>10:30</u>New leads<em>Moved</em></p><p><u>13:00</u>Callbacks<em>Flexible</em></p><small>Conceptual mockup · demo video in development</small></div>
+<p class="mut" style="font-size:14px"><b>Status:</b> designed. Not launched or commercially available. The product demonstration is being developed and will appear here.</p></article>
+<article class="card"><span class="pill">Flagship · In Development</span><h3>TyreConnect SA</h3><p class="mut">Our flagship platform for South African tyre businesses: a branded website, tyre catalogue, inventory, enquiries, quotations and customer management in one place.</p>
+<div class="mock ui" role="img" aria-label="Conceptual interface mockup, not a screenshot"><b>Enquiry to booking</b><p><u>01</u>Customer enquiry<em>Website</em></p><p><u>02</u>Quotation<em>Dashboard</em></p><p><u>03</u>Workshop booking<em>Fitment</em></p><small>Conceptual mockup · not a live product</small></div>
+<p class="mut" style="font-size:14px"><b>Status:</b> in development. Not launched or available for public use. <a href="#tyreconnect" style="color:var(--gold)">See the TyreConnect platform</a></p></article></div></div></section>
+
+<section id="tyreconnect"><div class="wrap"><div class="eyebrow">TyreConnect SA · Flagship platform · Powered by Café Gallery</div><span class="pill">In Development · Coming Soon</span>
+<h2 style="font-size:clamp(32px,5vw,60px);max-width:820px">Run your tyre business smarter with <span style="color:var(--gold)">TyreConnect.</span></h2>
+<p class="mut" style="max-width:720px;font-size:18px">Your complete digital platform for managing tyre sales enquiries, inventory, customers, quotations and business operations, all in one place. Built for South African tyre businesses.</p>
+<div class="cta"><a class="btn pick" data-svc="TyreConnect: request a quote" href="#contact">Request a Quote</a><a class="btn ghost pick" data-svc="TyreConnect: book a demo" href="#contact">Book a Demo</a></div>
+<div class="tcm" role="img" aria-label="Illustrative preview of the TyreConnect dashboard, not a live product"><div class="tch"><b>Business overview</b><span>Illustrative preview</span></div>
+<div class="kp"><div><small>Enquiries</small><i></i></div><div><small>Pending quotations</small><i></i></div><div><small>Stock items</small><i></i></div><div><small>Quoted this month</small><i></i></div></div>
+<div class="tcb"><div><small>Sales performance</small><svg viewBox="0 0 300 100" aria-hidden="true"><path d="M0 80L40 66L80 72L120 46L160 54L200 30L240 38L300 12V100H0Z" fill="#fbbd0b" fill-opacity=".15"/><path d="M0 80L40 66L80 72L120 46L160 54L200 30L240 38L300 12" fill="none" stroke="#fbbd0b" stroke-width="2.5"/></svg></div>
+<div><small>Recent activity</small><p><u>New enquiry</u>Fitment for 205/55R16</p><p><u>Quote sent</u>Quotation to customer</p><p><u>Booking</u>Wheel alignment</p></div></div></div>
+<h3 class="sh">Who it’s for</h3><div class="grid" id="tcAud"></div>
+<h3 class="sh">Problems it solves</h3><ul class="tcl" id="tcProb"></ul>
+<h3 class="sh">Ten connected modules</h3><div class="grid" id="tcMod"></div>
+<h3 class="sh">How it will work</h3><ol class="tcl" id="tcSteps"></ol>
+<h3 class="sh">What businesses gain</h3><div class="chips" id="tcBen"></div>
+<h3 class="sh">Plans</h3><div class="grid" id="tcPlans"></div>
+<p class="mut" style="margin-top:18px">The customer login is not live yet. Contact us to find out when your business can get started.</p>
+<div class="cta"><a class="btn pick" data-svc="TyreConnect: book a demo" href="#contact">Ready to connect your tyre business?</a></div></div></section>
+<section id="lab"><div class="wrap"><div class="eyebrow">Our Innovation Lab</div><h2>Agile, from first question to continuous improvement.</h2>
+<p class="mut" style="max-width:720px">We build in iterations, with feedback, prioritisation and collaboration throughout. Stages overlap and loop back: this is not a one-way waterfall.</p>
+<div class="pl" style="margin-top:20px"><svg id="ring" viewBox="0 0 400 400" role="group" aria-label="Eight Agile stages in an iterative loop"></svg><div><div class="stages" id="stages" role="tablist"></div><div class="card" id="sdesc" aria-live="polite"></div></div></div></div></section>
+
+<section id="why" class="lt"><div class="wrap"><div class="eyebrow">Why Café Gallery</div><h2>Research, design, engineering, testing, improvement.</h2>
+<p class="mut" style="max-width:760px">We approach each challenge methodically: understand it, study it, design for it, build it in manageable steps, test it properly and keep improving it. We avoid inflated claims, so everything we say about our work is something we can stand behind.</p></div></section>
+
+<section id="pricing" class="lt"><div class="wrap"><div class="eyebrow">Service Pricing</div><h2>Pricing, confirmed with you first.</h2>
+<div class="grid"><div class="card"><h3>Packages</h3><p class="mut">Starting prices and package comparisons (name, price in ZAR, inclusions, limitations, optional extras) will appear here once approved.</p></div>
+<div class="card"><h3>Custom quotations</h3><p class="mut">Custom software, complex e-commerce and bespoke integrations are quoted individually.</p><a class="btn" href="#contact">Request a quotation</a></div></div></div></section>
+
+<section id="book" class="vv"><div class="wrap" style="text-align:center"><div class="eyebrow">Book a Session</div><h2 style="font-size:clamp(34px,6vw,72px);max-width:900px;margin-inline:auto">Ready to book your session?</h2>
+<p class="mut" style="max-width:620px;margin:0 auto 24px;font-size:18px">Tell us the challenge, we’ll talk through the right solution, and you’ll get a scoped proposal. Tell us what time suits you and we’ll confirm it.</p>
+<div class="cta" style="justify-content:center"><a class="btn pick" data-svc="Book a discovery session" href="#contact">Book a Session</a><a class="btn ghost" href="https://wa.me/27671160853">WhatsApp us</a></div>
+<div class="bk"><span><b>01</b>Tell us your challenge</span><span><b>02</b>We discuss the solution</span><span><b>03</b>You receive a scoped proposal</span></div></div></section>
+<section id="contact"><div class="wrap"><div class="eyebrow">Contact Us</div><h2>Book your session: let’s engineer the solution.</h2>
+<p class="mut"><a href="https://wa.me/27671160853">WhatsApp 067 116 0853</a> · <a href="tel:+27671160853">Call 067 116 0853</a> · <a href="mailto:mrtsosane@outlook.com">mrtsosane@outlook.com</a></p>
+<form id="f" novalidate><div class="hp"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div><label for="n">Full name *</label><input id="n" name="n" autocomplete="name"><div class="err"></div></div>
+<div><label for="o">Business or organisation</label><input id="o" name="o" autocomplete="organization"><div class="err"></div></div>
+<div><label for="e">Email address *</label><input id="e" name="e" type="email" autocomplete="email"><div class="err"></div></div>
+<div><label for="t">Telephone number *</label><input id="t" name="t" type="tel" autocomplete="tel"><div class="err"></div></div>
+<div><label for="s">Service required *</label><select id="s" name="s"><option value="">Select…</option><option>Book a discovery session</option><option>Website development</option><option>E-commerce development</option><option>Custom software</option><option>Web applications</option><option>System integrations</option><option>Hosting and maintenance</option><option>TyreConnect: request a quote</option><option>TyreConnect: book a demo</option><option>Other</option></select><div class="err"></div></div>
+<div><label for="b">Approximate budget (optional)</label><input id="b" name="b" placeholder="R"><div class="err"></div></div>
+<div><label for="tf">Desired timeframe (optional)</label><input id="tf" name="tf"><div class="err"></div></div><div></div>
+<div class="full"><label for="d">Project description *</label><textarea id="d" name="d" rows="5"></textarea><div class="err"></div></div>
+<div class="full"><button class="btn" type="submit">Prepare my booking request</button></div></form><div id="out" hidden role="status"></div></div></section>
+</main>
+<footer><div class="wrap"><div class="grid"><div><b>Café Gallery</b><br>Digital Solutions. Limitless Possibilities.<br>Parent company of TyreConnect SA.</div>
+<div><a href="#about">About</a><a href="#pillars">Approach</a><a href="#lab">Innovation Lab</a></div>
+<div><a href="#products">Kay Callflow</a><a href="#tyreconnect">TyreConnect SA</a></div>
+<div><a href="#services">Web Solutions</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></div>
+© 2026 Café Gallery. Company registration details: to be supplied.</div></footer><a class="btn pick fab" data-svc="Book a discovery session" href="#contact">Book a Session</a>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script>
+(function(){
+var R=1,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function clip(p,n,d){var o=[];for(var i=0;i<p.length;i++){var a=p[i],b=p[(i+1)%p.length],da=a[0]*n[0]+a[1]*n[1]-d,db=b[0]*n[0]+b[1]*n[1]-d;if(da>=0)o.push(a);if(da*db<0){var t=da/(da-db);o.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t])}}return o}
+function blade(i){var p=[];for(var k=0;k<120;k++){var a=k/120*6.2832;p.push([Math.cos(a),Math.sin(a)])}
+var a1=(90+60*i)*Math.PI/180,a2=(210+60*i)*Math.PI/180;
+p=clip(p,[Math.cos(a1),Math.sin(a1)],.363);p=clip(p,[Math.cos(a2),Math.sin(a2)],-.248);return p}
+var B=[0,1,2,3,4,5].map(blade);
+var P=[["Discover","Understanding businesses, identifying challenges, researching opportunities and discovering what technology can achieve.","#lab"],["Create","Creative thinking, UI/UX design, digital experiences, branding and solution design.","#services"],["Develop","Software engineering, web application development, custom systems, integrations and technology implementation.","#services"],["Connect","Connecting businesses, systems, customers, platforms and digital ecosystems.","#services"],["Support","Technical support, hosting, maintenance, improvements, reliability and continued development.","#services"],["Grow","Helping businesses improve efficiency, expand their digital capabilities and create new opportunities through technology.","#pricing"]];
+var LD=["M-247.9,-179.6L-243.6,-185.6L-238.9,-191.3L-234.3,-197.3L-228.9,-202.9L-223.9,-208.9L-218.6,-214.3L-213.3,-219.6L-207.6,-224.9L-201.9,-229.9L-196.3,-235.3L-190.3,-239.9L-184.3,-244.6L-178.3,-248.9L-172.3,-253.2L-165.9,-257.2L-159.9,-261.2L-153.3,-265.2L-146.3,-269.2L-139,-273.2L-131.3,-276.9L-123.6,-280.2L-116.3,-283.6L-109,-286.6L-101.3,-289.2L-93.3,-291.9L-85.3,-294.2L-80,-289.2L-76,-282.2L-72,-275.2L-68,-268.6L-64,-261.6L-60,-254.6L-56,-247.9L-52,-240.9L-48,-233.9L-44,-226.9L-40.3,-220.3L-36.3,-213.9L-32.3,-206.9L-28.3,-199.9L-24.3,-193.3L-20.7,-186.6L-16.7,-179.6L-12.7,-172.9L-8.7,-165.9L-4.7,-158.9L-0.7,-151.9L3.3,-144.9L7.3,-138.3L11.3,-131.3L15.3,-124.3L19.3,-117.3L20,-111.6L12,-111.6L4,-111.6L-4,-111.6L-12,-111.6L-20,-111.6L-28,-111.6L-36,-111.6L-44,-111.6L-52,-111.6L-60,-111.6L-68,-111.6L-76,-111.6L-84,-111.6L-92,-111.6L-100,-111.6L-108,-111.6L-116,-111.6L-124,-111.6L-132,-111.6L-140,-111.6L-147.9,-111.6L-155.9,-111.6L-163.9,-111.6L-171.9,-111.6L-179.9,-111.6L-187.9,-111.6L-195.9,-111.6L-203.9,-111.6L-211.9,-111.6L-219.9,-111.6L-227.9,-111.6L-235.9,-111.6L-243.9,-111.6L-251.9,-111.6L-259.9,-111.6L-267.9,-111.6L-275.9,-111.6L-283.9,-111.6L-282.6,-118.3L-279.6,-125.3L-275.9,-132.6L-272.2,-140L-268.2,-147.3L-264.6,-153.9L-260.6,-160.6L-256.6,-166.9L-252.6,-172.9L-248.3,-178.9L-247.9,-179.6Z", "M-305.6,21.3L-305.9,13.3L-306.2,5.3L-306.2,-2.7L-305.9,-10.7L-305.6,-18.7L-304.9,-26.7L-304.2,-34.7L-303.2,-42.6L-301.9,-50.6L-300.6,-58.6L-298.9,-66.7L-296.9,-74.6L-289.2,-75.3L-281.2,-75.3L-273.2,-75.3L-265.2,-75.3L-257.2,-75.3L-249.3,-75.3L-241.3,-75.3L-233.3,-75.3L-225.3,-75.3L-217.3,-75.3L-209.3,-75.3L-201.3,-75.3L-193.3,-75.3L-185.3,-75.3L-177.3,-75.3L-169.3,-75.3L-161.3,-75.3L-153.3,-75.3L-145.3,-75.3L-137.3,-75.3L-129.3,-75.3L-121.3,-75.3L-113.3,-75.3L-105.3,-75.3L-97.3,-75.3L-89.3,-75.3L-87.3,-72L-91.3,-65L-95.3,-58.3L-99.3,-51L-103.3,-44L-107.3,-37.3L-111.3,-30.3L-115.3,-23.3L-119.3,-16.3L-123.3,-9.3L-127.3,-2.7L-131.3,4.3L-135.3,11.3L-139.3,18.3L-143.3,25.3L-147.3,32L-151.3,39L-155.3,46L-159.3,53L-163.3,59.6L-167.3,66.7L-171.3,73.6L-175.3,80.6L-178.9,87L-182.9,94L-186.9,100.6L-190.9,107.6L-194.9,114.6L-198.9,121.3L-202.9,128.6L-206.9,135.3L-210.9,142.3L-214.9,149.3L-218.9,155.9L-222.9,163.6L-226.9,170.3L-230.9,177.3L-234.9,184.3L-239.9,189.9L-244.6,183.6L-249.3,177.6L-253.6,171.3L-257.6,164.9L-261.6,158.9L-265.6,152.3L-269.2,145.3L-273.2,138L-276.9,130.6L-280.2,123.3L-283.6,115.6L-286.6,108L-289.2,100.3L-291.9,92.3L-294.2,84.3L-296.6,76.3L-298.6,68.3L-300.2,60.3L-301.6,52.3L-302.9,44.3L-303.9,36.3L-304.9,28.3L-305.6,21.3Z", "M-202.6,200.9L-198.6,194.3L-194.9,187.6L-190.9,180.6L-186.9,173.6L-183.3,167.3L-179.3,160.6L-175.3,153.6L-171.3,146.6L-167.3,139.6L-163.3,133L-159.6,126L-155.6,119.6L-151.6,112.6L-147.6,105.6L-143.6,98.6L-139.6,91.6L-135.6,85L-131.6,78L-127.6,71L-123.6,64L-119.6,57L-115.6,50.3L-111.6,43.3L-107.6,36.3L-103.6,43.3L-99.6,50.3L-95.3,57.6L-91.3,64.7L-87.3,71.3L-83.3,78L-79.3,85L-75.3,92L-71.3,99L-67.3,106L-63.3,113L-59.3,119.6L-55.3,126.6L-51.3,133.6L-47.3,140.6L-43.6,147.3L-40,153.9L-35.7,160.6L-31.7,167.9L-27.7,174.6L-24,181.6L-19.7,188.3L-15.7,195.3L-11.7,202.3L-7.7,209.3L-3.7,216.3L0.7,223.6L4.7,230.6L8.7,237.3L12.7,244.3L16.7,251.2L20.7,258.2L24.7,265.2L28.7,272.2L33,279.6L37,286.6L41,293.6L45,300.6L41,303.6L33,304.6L25,305.2L17,305.6L9,305.9L1,306.2L-7,305.9L-15,305.9L-23,305.2L-31,304.6L-39,303.6L-47,302.6L-55,300.9L-63,299.6L-71,297.9L-79,295.6L-87,293.6L-95,290.9L-103,288.2L-110.6,285.2L-118.6,282.2L-126,278.9L-133.6,275.6L-141,271.6L-148.3,267.6L-155.3,263.6L-161.9,259.6L-168.3,255.6L-174.6,251.2L-180.6,246.9L-186.6,242.6L-192.6,237.6L-198.6,232.9L-203.9,228.3L-209.9,222.6L-211.3,215.9L-207.3,208.9L-203.3,202.3L-202.6,200.9Z", "M16.7,178.9L12.7,171.9L8.7,164.9L4.7,157.9L0.7,150.9L-3.3,144L-7.3,137.3L-11.3,130.3L-15.3,123.6L-19.3,116.6L-19.7,111.3L-11.7,111.3L-3.7,111.3L4.3,111.3L12.3,111.3L20.3,111.3L28.3,111.3L36.3,111.3L44.3,111.3L52.3,111.3L60.3,111.3L68.3,111.3L76.3,111.3L84.3,111.3L92.3,111.3L100.3,111.3L108.3,111.3L116.3,111.3L124.3,111.3L132.3,111.3L140.3,111.3L148.3,111.3L156.3,111.3L164.3,111.3L172.3,111.3L180.3,111.3L188.3,111.3L196.3,111.3L204.3,111.3L212.3,111.3L220.3,111.3L228.3,111.3L236.3,111.3L244.3,111.3L252.2,111.3L260.2,111.3L268.2,111.3L276.2,111.3L284.2,111.3L282.6,118.3L279.2,125.6L275.9,133L272.2,140.3L268.2,147.9L264.2,154.6L260.2,161.6L256.2,167.6L252.2,173.6L247.9,179.6L243.6,185.6L238.9,191.6L233.9,197.3L228.9,203.3L223.9,208.9L217.9,214.9L212.9,220.3L206.9,225.6L200.9,230.9L195.3,235.9L189.3,240.6L182.9,245.6L176.9,249.9L170.9,253.9L164.9,257.9L158.6,261.9L151.9,265.9L145.3,269.6L138.6,272.9L131.6,276.6L124,279.9L116.6,283.2L109,286.2L101.3,288.9L93.3,291.6L85.3,294.2L80.6,288.9L76.3,282.2L72.3,274.9L68.3,268.2L64.3,261.6L60.3,254.2L56.3,247.6L52.3,240.6L48.3,233.6L44.3,226.6L40.3,219.9L36.3,212.9L32.3,205.9L28.3,198.9L24.7,192.6L20.7,185.6L16.7,178.9Z", "M141.6,-22L145.6,-29L149.6,-35.7L153.6,-43L157.6,-49.6L161.6,-56.6L165.6,-63.6L169.6,-70.6L173.6,-77.3L177.6,-84.3L181.6,-91.3L185.6,-98.3L189.6,-105L193.6,-112L197.6,-119L201.6,-126L205.6,-133L209.6,-139.6L213.6,-146.6L217.6,-153.6L221.6,-160.9L225.9,-168.3L230.3,-175.6L234.3,-182.6L238.3,-189.3L243.3,-186.3L247.9,-180.3L251.9,-174.3L256.2,-167.6L260.6,-161.3L264.6,-154.6L268.6,-147.9L272.6,-140.3L276.2,-132.6L279.9,-125L283.2,-117.3L286.2,-110L288.9,-102.3L291.6,-94.3L294.2,-86.6L296.2,-78.6L298.2,-70.6L300.2,-62.6L301.6,-54.6L302.9,-46.6L304.2,-38.6L304.9,-30.7L305.6,-22.7L306.2,-14.7L306.6,-6.7L306.6,1.3L306.2,9.3L305.9,17.3L305.6,25.3L304.6,33.3L303.6,41.3L302.6,49.3L300.9,57.3L299.6,65.3L297.6,73.6L290.2,75L282.2,75L274.2,75L266.2,75L258.2,75L250.3,75L242.3,75L234.3,75L226.3,75L218.3,75L210.3,75L202.3,75L194.3,75L186.3,75L178.3,75L170.3,75L162.3,75L154.3,75L146.3,75L138.3,75L130.3,75L122.3,75L114.3,75L106.3,75L98.3,75L90.3,75L87.6,71.6L91.6,64.7L95.6,57.6L99.6,50.6L103.6,44L107.6,37L111.6,30L115.6,23.3L119.6,16L123.6,9L127.6,2.3L131.6,-4.7L135.6,-11.7L139.6,-18.7L141.6,-22Z", "M12.7,-201.6L8.7,-208.3L4.7,-215.3L0.7,-222.3L-3.3,-229.3L-7.3,-236.3L-11,-242.9L-15,-249.6L-19,-256.2L-23,-263.2L-27,-270.2L-31,-276.9L-35,-283.9L-39,-290.9L-43,-297.9L-43.3,-303.6L-35.3,-304.6L-27.3,-305.2L-19.3,-305.9L-11.3,-306.2L-3.3,-306.6L4.7,-306.6L12.7,-306.2L20.7,-305.9L28.7,-305.2L36.7,-304.2L44.6,-303.2L52.6,-301.9L60.6,-300.6L68.7,-298.9L76.6,-296.9L84.6,-294.6L92.6,-292.2L100.6,-289.6L108.6,-286.6L116,-283.9L123,-280.9L130,-277.6L138,-273.6L145.3,-269.9L151.9,-265.9L158.9,-261.9L165.6,-257.9L171.9,-253.6L178.3,-249.3L184.6,-244.6L190.6,-239.9L196.6,-235.3L202.6,-229.9L208.6,-224.3L212.9,-218.6L208.9,-211.6L204.9,-204.9L201.3,-198.3L197.3,-191.3L193.3,-184.6L189.6,-177.9L185.9,-171.3L181.9,-164.9L177.9,-157.9L173.9,-150.9L169.9,-144L165.9,-137.3L161.9,-130.3L157.9,-123.3L153.9,-116.3L149.9,-109.6L146.3,-102.6L142.3,-96.3L138.6,-89.6L134.6,-83L130.6,-76L126.6,-69L122.6,-62.3L118.6,-55.3L114.6,-48.3L110.6,-41.6L106.3,-39.6L102.3,-46.6L97.6,-54.3L93.6,-61.3L89.6,-68L86,-74.6L82,-81.3L78,-88.3L74,-95.3L70,-102.3L66,-109L62,-116L58,-123L54,-129.6L50.3,-136.3L46.3,-143.3L42.3,-150.3L38.3,-156.9L34.3,-163.9L30.7,-170.9L26.3,-177.6L22.3,-184.6L18.3,-191.6L14.7,-198.6L12.7,-201.6Z"];
+function fill(svg,btn){svg.innerHTML=LD.map(function(d,i){return '<path data-i="'+i+'"'+(btn?' tabindex="0" role="button" aria-label="'+P[i][0]+'"':'')+' fill="#fbbd0b" d="'+d+'"/>'}).join('')}
+var mini=document.getElementById('mini');fill(mini);var hs=document.getElementById('heroSvg');fill(hs);
+var ap=document.getElementById('ap');fill(ap,1);
+var cur=0,glow=[0,0,0,0,0,0];
+function setA(i,go){cur=i;ap.querySelectorAll('path').forEach(function(p,k){p.classList.toggle('on',k==i)});
+document.querySelectorAll('#pbtn button').forEach(function(b,k){b.classList.toggle('on',k==i)});
+document.getElementById('pdesc').innerHTML='<h3>'+P[i][0]+'</h3><p>'+P[i][1]+'</p><a class="btn ghost" href="'+P[i][2]+'">Explore '+P[i][0]+'</a>';
+if(go)document.getElementById('pillars').scrollIntoView()}
+document.getElementById('pbtn').innerHTML=P.map(function(p,i){return '<button type="button" role="tab">'+(i+1)+'. '+p[0]+'</button>'}).join('');
+document.querySelectorAll('#pbtn button').forEach(function(b,i){b.onclick=function(){setA(i)}});
+ap.addEventListener('click',function(e){var i=e.target.dataset.i;if(i!=null)setA(+i)});
+ap.addEventListener('keydown',function(e){if((e.key=='Enter'||e.key==' ')&&e.target.dataset.i!=null){e.preventDefault();setA(+e.target.dataset.i)}});
+hs.style.pointerEvents='auto';hs.addEventListener('click',function(e){var i=e.target.dataset.i;if(i!=null)setA(+i,1)});
+setA(0);
+var S=[["Discovery and requirements","Understand the business, users, objectives, challenges and requirements."],["Research and analysis","Study the problem, investigate solutions, assess feasibility and identify risks."],["Planning and architecture","Define the solution structure, technical architecture, scope and priorities."],["UI/UX design and prototyping","User journeys, wireframes, interface designs and interactive prototypes."],["Agile development","Build in manageable iterations or sprints, with regular feedback."],["Testing and quality assurance","Test functionality, usability, compatibility, security and performance."],["Deployment and delivery","Prepare for release and deploy through an approved process."],["Monitoring and continuous improvement","Evaluate performance, gather feedback, resolve issues and improve. Insights loop back into planning."]];
+var st=document.getElementById('stages');st.innerHTML=S.map(function(s,i){return '<button type="button">'+(i+1)+'. '+s[0]+'</button>'}).join('');
+function setS(i){document.querySelectorAll('#ring g').forEach(function(g,k){g.firstChild.setAttribute('fill',k==i?'#fbbd0b':'#111a55');g.lastChild.setAttribute('fill',k==i?'#111':'#f4f4f4')});st.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k==i)});document.getElementById('sdesc').innerHTML='<h3>'+S[i][0]+'</h3><p class="mut">'+S[i][1]+' Feedback from this stage can return to any earlier stage.</p>'}
+st.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){setS(i)}});
+var ring=document.getElementById('ring'),rh='<circle cx="200" cy="200" r="140" fill="none" stroke="#3a4bb0" stroke-dasharray="4 8"/><text x="200" y="196" text-anchor="middle" fill="#a3a3a3" font-size="13" font-family="ui-monospace,monospace" letter-spacing="3">ITERATE</text><text x="200" y="216" text-anchor="middle" fill="#fbbd0b" font-size="10" font-family="ui-monospace,monospace" letter-spacing="2">NOT A WATERFALL</text>';
+S.forEach(function(s,i){var a=i/8*6.2832-1.5708,x=200+140*Math.cos(a),y=200+140*Math.sin(a);rh+='<g data-s="'+i+'" tabindex="0" role="button" aria-label="'+s[0]+'" style="cursor:pointer"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="22" fill="#111a55" stroke="#fbbd0b"/><text x="'+x.toFixed(1)+'" y="'+(y+5).toFixed(1)+'" text-anchor="middle" fill="#f4f4f4" font-size="15" font-weight="700">'+(i+1)+'</text></g>'});
+ring.innerHTML=rh;ring.addEventListener('click',function(e){var g=e.target.closest('g');if(g)setS(+g.dataset.s)});ring.addEventListener('keydown',function(e){var g=e.target.closest&&e.target.closest('g');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();setS(+g.dataset.s)}});
+setS(0);
+var PRICING_APPROVED=true; /* set true once monthly prices and setup fee are approved */
+var tcA=[["Independent tyre shops","Look professional online and stop losing enquiries."],["Established retailers","Bring stock, quotes and customers into one system."],["Multi-branch businesses","See every branch’s activity from one dashboard."],["Commercial and truck specialists","Quote on heavy-duty ranges and repeat accounts."],["Fleet service providers","Track fleet customers, vehicles and follow-ups."]];
+var tcP=["Managing stock manually without visibility","Losing customer enquiries","Preparing quotations through disconnected systems","No professional online presence","Struggling to monitor branch performance","Losing track of customers and follow-ups"];
+var tcM=[["Professional business website","A branded website showing your services, tyres and contact details."],["Tyre catalogue management","Add your own brands, sizes and prices, and keep the catalogue current."],["Manual inventory management","Record and update your own stock so you always know what you hold."],["Customer enquiry management","Every website enquiry lands in one inbox, ready to action."],["Quotation management","Build, send and track quotations from a single screen."],["Customer relationship management","Keep customer details, history and follow-ups together."],["Workshop bookings","Manage fitment and service bookings alongside your quotes."],["Multi-branch management","Run several branches under one account, depending on your plan."],["Staff management","Give team members the access they need, depending on your plan."],["Reports and analytics","Understand enquiries, quotations and stock at a glance."]];
+var tcS=[["Subscribe to TyreConnect","Choose the plan that suits your business."],["Set up your profile and website","Add your business details and branding."],["Add products, prices and stock","Load your tyre range and keep stock up to date."],["Receive enquiries, send quotations","Respond to customers from your dashboard."]];
+var tcB=["Professional online presence","Better organisation","Improved customer service","Faster quotation processing","Better stock visibility","Centralised business information","More control over operations"];
+var tcL=[["Starter","R299","For shops that need a professional online presence.",["Professional branded website","Business information and services","Tyre catalogue","Customer enquiry forms","WhatsApp integration","Basic reporting"]],["Professional","R599","Everything in Starter, plus:",["Management dashboard","Inventory management","Quotation management","Customer management","Workshop bookings","Promotions","Enhanced reporting"]],["Enterprise","R999","Everything in Professional, plus:",["Multiple branches","Advanced inventory features","Staff roles and permissions","Fleet management features","Advanced reporting","Priority support"]]];
+function $(i){return document.getElementById(i)}
+$('tcAud').innerHTML=tcA.map(function(a){return '<div class="card"><h3>'+a[0]+'</h3><p class="mut">'+a[1]+'</p></div>'}).join('');
+$('tcProb').innerHTML=tcP.map(function(a){return '<li>'+a+'</li>'}).join('');
+$('tcMod').innerHTML=tcM.map(function(a,i){return '<div class="card"><span class="pill">'+(i<9?'0':'')+(i+1)+'</span><h3>'+a[0]+'</h3><p class="mut">'+a[1]+'</p></div>'}).join('');
+$('tcSteps').innerHTML=tcS.map(function(a){return '<li><b style="color:var(--tx)">'+a[0]+'.</b> '+a[1]+'</li>'}).join('');
+$('tcBen').innerHTML=tcB.map(function(a){return '<span>'+a+'</span>'}).join('');
+$('tcPlans').innerHTML=tcL.map(function(p){return '<div class="card"><h3>'+p[0]+'</h3><p class="mut">'+p[2]+'</p><div class="pr">'+(PRICING_APPROVED?p[1]+' / month · R10,000 setup':'Pricing to be confirmed')+'</div><ul>'+p[3].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><a class="btn ghost pick" data-svc="TyreConnect: request a quote" href="#contact">Request a quote</a></div>'}).join('');
+document.querySelectorAll('.pick').forEach(function(a){a.addEventListener('click',function(){$('s').value=a.dataset.svc})});
+var hovP=-1,rail=document.getElementById('rail');rail.innerHTML=P.map(function(p,i){return '<button type="button" data-i="'+i+'">0'+(i+1)+' '+p[0]+'</button>'}).join('');
+function hp(b,i){b.onmouseenter=b.onfocus=function(){hovP=i};b.onmouseleave=b.onblur=function(){hovP=-1}}
+rail.querySelectorAll('button').forEach(function(b,i){hp(b,i);b.onclick=function(){setA(i,1)}});document.querySelectorAll('#pbtn button').forEach(hp);
+var rv=document.querySelectorAll('section:not(#hero) h2,.card,.pl,#contact form');rv.forEach(function(x){x.classList.add('rv')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});rv.forEach(function(x){io.observe(x)});setTimeout(function(){rv.forEach(function(x){x.classList.add('in')})},3500);
+/* form: honest, no backend */
+var f=document.getElementById('f'),out=document.getElementById('out');
+f.addEventListener('submit',function(e){e.preventDefault();var v={},ok=true;new FormData(f).forEach(function(x,k){v[k]=String(x).trim()});
+f.querySelectorAll('.err').forEach(function(x){x.textContent=''});
+function bad(id,m){ok=false;document.getElementById(id).parentNode.querySelector('.err').textContent=m}
+if(v.website)return;if(!v.n)bad('n','Please enter your name.');if(!/^\S+@\S+\.\S+$/.test(v.e))bad('e','Enter a valid email address.');
+if(v.t.replace(/\D/g,'').length<9)bad('t','Enter a valid phone number.');if(!v.s)bad('s','Choose a service.');if(v.d.length<10)bad('d','Please describe your project.');
+if(!ok)return;
+var txt='Name: '+v.n+'\nBusiness: '+v.o+'\nEmail: '+v.e+'\nPhone: '+v.t+'\nService: '+v.s+'\nBudget: '+v.b+'\nTimeframe: '+v.tf+'\n\n'+v.d;
+out.hidden=false;out.innerHTML='<b>Your enquiry has not been sent yet.</b> The online submission service is not connected in this preview. Send it now using:<br><br><a class="btn" href="mailto:mrtsosane@outlook.com?subject='+encodeURIComponent('Project enquiry: '+v.s)+'&body='+encodeURIComponent(txt)+'">Email</a> <a class="btn ghost" href="https://wa.me/27671160853?text='+encodeURIComponent(txt)+'">WhatsApp</a>';out.scrollIntoView({block:'nearest'})});
+/* 3D */
+var cv=document.getElementById('c3d'),ready=function(){document.body.classList.add('ready')};
+var gl=null;try{if(window.THREE){gl=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}}catch(e){gl=null}
+if(!gl||reduce){cv.style.display='none';hs.style.display='block';document.getElementById('skip').remove();ready();return}
+var dpr=Math.min(devicePixelRatio,matchMedia('(max-width:760px)').matches?1.25:1.75);gl.setPixelRatio(dpr);
+gl.toneMapping=THREE.ACESFilmicToneMapping;gl.toneMappingExposure=1.1;var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,50);cam.position.z=5;
+sc.add(new THREE.AmbientLight(0xffffff,.25));var l1=new THREE.DirectionalLight(0xfff1c2,1.1);l1.position.set(-2,3,4);sc.add(l1);var l2=new THREE.PointLight(0xfbbf0d,.9,10);l2.position.set(2,-2,2.5);sc.add(l2);
+var pm=new THREE.PMREMGenerator(gl),es=new THREE.Scene();es.background=new THREE.Color(0x090909);
+[[-5,4,3,5,1,3,6],[5,-2,3,1,5,3,2.5],[0,-5,2,6,1,3,3],[0,5,-4,8,1,2,4]].forEach(function(b){var m=new THREE.Mesh(new THREE.BoxGeometry(b[3],b[4],b[5]),new THREE.MeshBasicMaterial({color:new THREE.Color(b[6],b[6],b[6])}));m.position.set(b[0],b[1],b[2]);es.add(m)});
+sc.environment=pm.fromScene(es,.04).texture;var g=new THREE.Group();sc.add(g);var lift=[0,0,0,0,0,0];var M=[];
+B.forEach(function(pts,i){var cx=0,cy=0;pts.forEach(function(q){cx+=q[0];cy+=q[1]});cx/=pts.length;cy/=pts.length;
+var sh=new THREE.Shape();pts.forEach(function(q,k){k?sh.lineTo(q[0]-cx,q[1]-cy):sh.moveTo(q[0]-cx,q[1]-cy)});
+var geo=new THREE.ExtrudeGeometry(sh,{depth:.1,bevelEnabled:true,bevelSize:.012,bevelThickness:.015,bevelSegments:2});geo.translate(0,0,-.05);
+var mat=new THREE.MeshPhysicalMaterial({color:0xfbbd0b,metalness:.7,roughness:.32,clearcoat:.8,clearcoatRoughness:.15,iridescence:.5,iridescenceIOR:1.3,iridescenceThicknessRange:[250,650],emissive:0xfbbd0b,emissiveIntensity:0});
+var m=new THREE.Mesh(geo,mat);m.userData={i:i,c:[cx,cy]};g.add(m);M.push(m)});
+function size(){var s=Math.min(cv.clientWidth,cv.clientHeight)||600;gl.setSize(s,s,false)}size();addEventListener('resize',size);
+var tx=0,ty=0,hov=-1,t0=performance.now(),dur=2400,vis=true,skipped=false;
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(document.getElementById('hero'));
+if(sessionStorage.getItem('cgIntro')){skipped=true;ready()}
+document.getElementById('skip').onclick=function(){skipped=true;ready();sessionStorage.setItem('cgIntro','1')};
+addEventListener('pointermove',function(e){tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2});
+var rc=new THREE.Raycaster(),mv=new THREE.Vector2();
+function pick(e){var r=cv.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height*2-1));rc.setFromCamera(mv,cam);var h=rc.intersectObjects(M);return h.length?h[0].object.userData.i:-1}
+cv.style.pointerEvents='auto';cv.addEventListener('pointermove',function(e){hov=pick(e);cv.style.cursor=hov>=0?'pointer':'default'});
+cv.addEventListener('pointerleave',function(){hov=-1});
+cv.addEventListener('click',function(e){var i=pick(e);if(i>=0)setA(i,1)});
+var rx=0,ry=0;
+function ease(x){return 1-Math.pow(1-x,3)}
+function loop(now){requestAnimationFrame(loop);if(!vis)return;
+var p=skipped?1:Math.min((now-t0)/dur,1);if(p>=1&&!skipped){skipped=true;ready();sessionStorage.setItem('cgIntro','1')}
+var e=ease(p),sy=scrollY/innerHeight,o=(e-1)*.32+Math.min(sy,1)*.25;
+rx+=(ty*.28-rx)*.06;ry+=(tx*.4-ry)*.06;g.rotation.x=rx;g.rotation.y=ry;g.rotation.z=(1-e)*-.9+sy*.5;g.scale.setScalar(1+(1-e)*.5);
+M.forEach(function(m,i){var c=m.userData.c,k=1+o*1.1;var eb=ease(Math.max(0,Math.min(1,p*1.5-i*.1))),lt=(i==hov||i==hovP)?.28:0;lift[i]+=(lt-lift[i])*.14;m.position.set(c[0]*k,c[1]*k,lift[i]+(1-eb)*2.2);m.rotation.z=o*.35;m.rotation.x=(1-eb)*1.1-lift[i]*ty*.6;m.rotation.y=(1-eb)*-.8+lift[i]*tx*.6;
+var tgt=(i==cur?.75:0)+(i==hov?.5:0)+(i==hovP?.8:0);glow[i]+=(tgt-glow[i])*.12;m.material.emissiveIntensity=glow[i];m.material.opacity=1});
+gl.render(sc,cam)}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
